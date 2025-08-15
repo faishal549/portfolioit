@@ -4,7 +4,7 @@ const Projects = () => {
             title: "CareerGrid",
             description:
                 "A portfolio directory where users can create and share resumes, and recruiters can filter and view profiles.",
-            image: "/public/cg.png",
+            image: "/cg.png",
             tech: ["React", "Node.js", "Express", "MongoDB", "TailwindCSS", "Redux"],
             liveLink: "https://careergrid-1.onrender.com",
             githubLink: "https://github.com/faishal549/CareerGrid.git",
@@ -13,7 +13,7 @@ const Projects = () => {
             title: "Netflix-GPT",
             description:
                 "AI-powered movie recommendation web app. Integrated OpenAI GPT API to suggest movies based on user preferences.",
-            image: "/public/ng.png",
+            image: "/ng.png",
             tech: ["React", "OpenAI API", "Redux", "React-Router", "TailwindCSS"],
             liveLink: "https://movie-net-flixgpt.netlify.app",
             githubLink: "https://github.com/faishal549/NetflixGPT.git",
@@ -22,7 +22,7 @@ const Projects = () => {
             title: "DevTinder",
             description:
                 "A full-stack social platform where developers can connect, send friend requests, and manage connections.",
-            image: "/public/dt.png",
+            image: "/dt.png",
             tech: ["React", "Node.js", "Express", "MongoDB", "TailwindCSS", "Redux"],
             liveLink: "https://devtinder.club",
             githubLink: "https://github.com/faishal549/DevTinder.git",
@@ -31,7 +31,7 @@ const Projects = () => {
             title: "Portfolio Website",
             description:
                 "A personal portfolio website showcasing my skills, projects, and certificates with a modern UI.",
-            image: "/public/pf.png",
+            image: "/pf.png",
             tech: ["React", "TailwindCSS", "React-Scroll"],
             liveLink: "#",
             githubLink: "#",
